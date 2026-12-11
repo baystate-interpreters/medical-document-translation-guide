@@ -1,4 +1,5 @@
 Medical Translation
+
 Medical information needs to be understood – irrespective of what language a person speaks. For those accessing healthcare services in a language other than English, translated medical information can assist to aid understanding of key medical information.
 
 Besides translating from one language to another, medical translation also requires knowledge of medical terms and careful management of information. Particular care should also be taken in dealing with private patient information.
@@ -54,7 +55,7 @@ Examples of such information include:
 - Patient medical information
 - Doctors’ notes
 - Past diagnosis information
-- Medical treatment information(https://www.baystateinterpreters.com/industries.html)
+- Medical treatment information
 - Hospital admission information
 - Discharge information
 - Referral information
@@ -131,7 +132,7 @@ Examples of such information include:
 - Healthcare information leaflets
 - Insurance related medical information
 Organisations should identify which information is most important to enable people to effectively access services and then decide which information should be translated.
-Medical Translation and Interpretation
+Medical Translation and Interpretation(https://www.baystateinterpreters.com/industries.html)
 Whilst both medical translation and medical interpretation assist with cross-language communication, they are distinct services.
 
 Medical translation translates written information – for example, medical documents, forms and instructions.
